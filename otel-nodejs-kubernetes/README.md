@@ -1,7 +1,5 @@
 # Node.js on Kubernetes: OpenTelemetry Operator vs SDK, with Pino log correlation
 
-Companion code for the article [Instrumenting Node.js on Kubernetes: Operator vs SDK](https://www.randoli.io/blogs/otel-nodejs-kubernetes/).
-
 One Express + Pino image runs as two Deployments:
 
 - `otel-brew-sdk` preloads `app/tracing.js` with `node --require`. The OpenTelemetry SDK ships inside the image.
